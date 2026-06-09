@@ -1,0 +1,25 @@
+<div class="inline-drawer">
+    <div class="inline-drawer-toggle inline-drawer-header">
+        <b>🌸 日语沉浸式点读学习箱</b>
+        <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+    </div>
+    <div class="inline-drawer-content" style="padding: 15px; background: #1a1c1e; color: #fff;">
+        <div class="settings_section" style="margin-bottom:12px;">
+            <label style="display:block; margin-bottom:5px;"><b>声线切换 (Voice Selection)</b></label>
+            <select id="ja_voice_select" class="text_pole" style="width:100%; padding:5px; background:#2a2a2a; color:#fff; border:1px solid #444;">
+                <option value="ja_female_1" selected>七海 (ja_female_1) · 日式温柔女声</option>
+                <option value="ja_male_1">圭太 (ja_male_1) · 日式少年男声</option>
+            </select>
+        </div>
+        <div class="settings_section">
+            <label style="display:flex; justify-content:space-between; margin-bottom:5px;">
+                <span><b>语速控制 (Speech Rate)</b></span>
+                <span id="ja_speed_val" style="color:#ffd700; font-family:monospace;">1.0x</span>
+            </label>
+            <input type="range" id="ja_speed_slider" min="0.5" max="2.0" step="0.1" value="1.0" style="width:100%; accent-color:#ffd700;">
+        </div>
+        <div style="font-size:11px; opacity:0.6; margin-top:12px; line-height:1.4;">
+            提示：在对话框中点击日语旁边的 🎵 图标可调节语速朗读；直接点击句子中的汉字，能在汉字头顶切换显示或隐藏平假名注音。
+        </div>
+    </div>
+</div>
