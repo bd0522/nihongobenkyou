@@ -1,0 +1,8 @@
+{
+  "name": "st-japanese-learn-lock",
+  "display_name": "🌸 日语沉浸式点读学习箱",
+  "version": "1.0.0",
+  "description": "提供中日双语对照、点击平假名转换与可调语速的免费日语点读系统",
+  "author": "宝宝",
+  "entry_point": "index.js"
+}
